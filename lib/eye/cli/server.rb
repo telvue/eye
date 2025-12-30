@@ -14,6 +14,8 @@ private
   end
 
   def ruby_path
+    exe = "/proc/self/exe"
+    return exe if File.executable?(exe)
     RbConfig.ruby
   end
 
